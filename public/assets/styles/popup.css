@@ -1,0 +1,214 @@
+/* Overlay */
+.overlay {
+    position: fixed;
+    inset: 0;
+    background: rgba(0, 0, 0, 0.8);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    z-index: 5000;
+}
+
+/* Dialog */
+#dialog {
+    background: #fff;
+    border: 1px solid #dedede;
+    border-radius: 8px;
+    max-width: 450px;
+    width: 90vw;
+    max-height: 90vh;
+    overflow-y: auto;
+    padding: 37px;
+    position: relative;
+    box-shadow: 0 10px 15px rgba(0, 0, 0, 0.1);
+    font-family: "Inter", sans-serif;
+}
+
+/* Content */
+.content {
+    display: flex;
+    flex-direction: column;
+    gap: 24px;
+}
+
+/* Tabs */
+.tablist {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    background: #f3f3f3;
+    padding: 4px;
+    border-radius: 6px;
+    gap: 4px;
+}
+
+.tab {
+    padding: 3px 12px;
+    background: transparent;
+    border: none;
+    font-size: 14px;
+    font-weight: 600;
+    border-radius: 4px;
+    cursor: pointer;
+}
+
+.tab.active {
+    background: #fff;
+    color: #000;
+}
+
+/* Panels */
+.panel {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 16px;
+}
+
+.panel.hidden {
+    display: none;
+}
+
+.panel h1 {
+    margin: 0;
+    font-size: 24px;
+    font-weight: 600;
+}
+
+.panel p {
+    color: #707070;
+    font-size: 14px;
+    text-align: center;
+    margin-left: 4%;
+    align-self: flex-start;
+}
+
+/* Social button */
+.social-btn {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border: 1px solid #dedede;
+    border-radius: 6px;
+    background: #fff;
+    padding: 8px;
+    font-size: 14px;
+    font-weight: 600;
+    cursor: pointer;
+    width: 93%;
+    transition: background 0.2s;
+}
+
+.social-btn img {
+    width: 16px;
+    height: 16px;
+    margin-right: 8px;
+}
+
+.social-btn:hover {
+    background: #f3f3f3;
+}
+
+/* Separator */
+.separator {
+    display: flex;
+    align-items: center;
+    width: 92%;
+    color: #707070;
+    font-size: 14px;
+}
+
+.separator span {
+    padding: 0 12px;
+    background: #fff;
+}
+
+.separator::before,
+.separator::after {
+    content: "";
+    flex: 1;
+    height: 1px;
+    background: #ccc;
+}
+
+/* Form inputs */
+form {
+    display: grid;
+    width: 100%;
+    max-width: 350px;
+    gap: 16px;
+}
+
+form input {
+    height: 40px;
+    border: 1px solid #dedede;
+    border-radius: 6px;
+    padding: 8px;
+    font-size: 14px;
+}
+
+form input:focus {
+    border-color: #000;
+    outline: none;
+}
+
+/* Submit button */
+.submit-btn {
+    background: #2563eb;
+    /* blue-600 */
+    color: #fff;
+    border: 1px solid #dedede;
+    border-radius: 6px;
+    height: 40px;
+    font-size: 14px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background 0.2s;
+}
+
+.submit-btn:hover {
+    background: #000;
+}
+
+/* Forgot */
+.forgot {
+    margin-top: 16px;
+    font-size: 14px;
+}
+
+.forgot a {
+    text-decoration: underline;
+    color: #000;
+}
+
+.forgot a:hover {
+    color: #333;
+}
+
+/* Close button */
+.close-btn {
+    position: absolute;
+    top: -3px;
+    right: 9px;
+    background: transparent;
+    border: none;
+    font-size: 23px;
+    cursor: pointer;
+    opacity: 0.7;
+    transition: opacity 0.2s;
+}
+
+.close-btn:hover {
+    opacity: 1;
+}
+
+/* Hidden utility */
+.hidden {
+    display: none;
+}
+
+@media (max-width:600px) {
+    .panel p {
+        margin-left: 0px;
+    }
+
+}
